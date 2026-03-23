@@ -1,0 +1,100 @@
+# 🌗 Sistema de Preferência de Tema (PHP)
+
+Este projeto é um exemplo simples em PHP que permite ao usuário escolher entre tema claro ou escuro. A preferência é armazenada utilizando **cookies**, garantindo que o tema selecionado seja mantido entre sessões.
+
+---
+
+## 📌 Funcionalidades
+
+* Alternância entre tema claro 🌞 e escuro 🌙
+* Persistência da escolha do usuário via cookies
+* Interface simples e intuitiva
+* Fácil integração com qualquer projeto PHP
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+* PHP
+* HTML5
+* CSS3
+
+---
+
+## 📂 Estrutura do Projeto
+
+```
+/
+├── index.php        # Página principal
+├── set_tema.php     # Define o tema via cookie
+├── style.css        # Estilos dos temas
+```
+
+---
+
+## ⚙️ Como Funciona
+
+1. O sistema verifica se existe um cookie chamado `tema`.
+2. Caso exista, ele aplica o tema salvo ("claro" ou "escuro").
+3. Caso não exista, o tema padrão será **claro**.
+4. O usuário pode alterar o tema clicando nos links disponíveis.
+5. A escolha é salva em um cookie e reaplicada automaticamente nas próximas visitas.
+
+---
+
+## 🚀 Como Usar
+
+1. Clone ou copie os arquivos para seu servidor local (ex: XAMPP, WAMP, Laragon).
+2. Certifique-se de que o PHP está funcionando.
+3. Acesse o projeto pelo navegador:
+
+```
+http://localhost/seu-projeto/
+```
+
+4. Clique em uma das opções de tema:
+
+   * 🌞 Tema Claro
+   * 🌙 Tema Escuro
+
+---
+
+## 💡 Exemplo de Código (index.php)
+
+```php
+<?php
+$tema = "claro"; // padrão
+
+if (isset($_COOKIE["tema"])) {
+    $tema = $_COOKIE["tema"];
+}
+?>
+
+<body class="<?= $tema ?>">
+```
+
+---
+
+## 📌 Observações
+
+* Certifique-se de que o arquivo `set_tema.php` esteja configurado corretamente para definir o cookie.
+* Os estilos para os temas devem estar definidos no arquivo `style.css`.
+
+---
+
+## 📄 Licença
+
+Este projeto é livre para uso e modificação para fins de estudo.
+
+---
+
+## ✨ Melhorias Futuras
+
+* Adicionar mais temas (ex: azul, verde, etc.)
+* Salvar preferência no banco de dados
+* Criar botão toggle em vez de links
+* Detectar preferência do sistema (dark mode automático)
+
+---
+
+Feito com 💻 e PHP!
